@@ -28,3 +28,8 @@ Clone the repository and enter the project directory:
 ```bash
 git clone <repository-url>
 cd student-portal
+
+## Build
+
+Compile the application using:
+g++ -std=c++17 src/*.cpp -o student-portal
