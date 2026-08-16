@@ -4,5 +4,6 @@
 #include "student.h"
 
 void showDashboard(const Student& student);
+double calculateAcademicScore(const Student& student);
 
 #endif
