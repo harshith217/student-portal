@@ -8,11 +8,10 @@
 
 int main() {
     Student student = loadStudent("data/students.txt");
-
+std::cout << "\n========== STUDENT PORTAL ==========\n";
     int choice;
 
     do {
-        std::cout << "\n========== ACADEMIC PORTAL ==========\n";
         std::cout << "1. Login\n";
         std::cout << "2. Profile\n";
         std::cout << "3. Dashboard\n";
