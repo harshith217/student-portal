@@ -9,5 +9,6 @@ struct Credentials {
 };
 
 bool authenticate(const Credentials& credentials);
+void loginPrompt();
 
 #endif
