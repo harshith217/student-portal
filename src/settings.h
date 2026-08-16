@@ -3,5 +3,6 @@
 
 void showSettings();
 void updateNotificationPreference(bool enabled);
+void displayAccountPreference();
 
 #endif
