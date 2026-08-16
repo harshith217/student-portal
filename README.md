@@ -33,3 +33,9 @@ cd student-portal
 
 Compile the application using:
 g++ -std=c++17 src/*.cpp -o student-portal
+
+## Run
+
+Start the application with:
+
+./student-portal
