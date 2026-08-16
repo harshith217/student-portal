@@ -12,7 +12,7 @@ int main() {
     int choice;
 
     do {
-        std::cout << "\n========== STUDENT PORTAL ==========\n";
+        std::cout << "\n========== ACADEMIC PORTAL ==========\n";
         std::cout << "1. Login\n";
         std::cout << "2. Profile\n";
         std::cout << "3. Dashboard\n";
