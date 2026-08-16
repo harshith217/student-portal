@@ -4,5 +4,6 @@
 #include "student.h"
 
 void showProfile(const Student& student);
+void showAcademicIdentity(const Student& student);
 
 #endif
