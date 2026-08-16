@@ -16,3 +16,8 @@ A basic command-line student portal implemented in C++17.
 - `data/` contains persistent student records.
 - `tests/` contains basic tests.
 
+## Prerequisites
+
+- C++17 compatible compiler
+- macOS, Linux, or another Unix-like environment
+
