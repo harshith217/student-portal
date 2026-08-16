@@ -10,3 +10,9 @@ void showProfile(const Student& student) {
     std::cout << "Semester   : " << student.semester << '\n';
     std::cout << "CGPA       : " << student.cgpa << '\n';
 }
+
+void showAcademicIdentity(const Student& student) {
+    std::cout << "\nAcademic identity: "
+              << student.department
+              << ", Semester " << student.semester << '\n';
+}
