@@ -39,3 +39,6 @@ g++ -std=c++17 src/*.cpp -o student-portal
 Start the application with:
 
 ./student-portal
+
+## Development Notes
+The application uses modular C++ components.
