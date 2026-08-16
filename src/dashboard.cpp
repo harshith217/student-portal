@@ -11,3 +11,7 @@ void showDashboard(const Student& student) {
     std::cout << "Status       : Good\n";
     std::cout << "========================================\n";
 }
+
+double calculateAcademicScore(const Student& student) {
+    return student.cgpa * 10.0;
+}
