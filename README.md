@@ -21,3 +21,10 @@ A basic command-line student portal implemented in C++17.
 - C++17 compatible compiler
 - macOS, Linux, or another Unix-like environment
 
+## Setup
+
+Clone the repository and enter the project directory:
+
+```bash
+git clone <repository-url>
+cd student-portal
