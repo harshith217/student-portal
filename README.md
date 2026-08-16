@@ -10,3 +10,9 @@ A basic command-line student portal implemented in C++17.
 - Account settings
 - File-based student data
 
+## Project Structure
+
+- `src/` contains application source files.
+- `data/` contains persistent student records.
+- `tests/` contains basic tests.
+
