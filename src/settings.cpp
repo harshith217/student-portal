@@ -14,3 +14,9 @@ void updateNotificationPreference(bool enabled) {
     notificationsEnabled = enabled;
     std::cout << "Notification preference updated.\n";
 }
+
+void displayAccountPreference() {
+    std::cout << "Account notification preference is currently "
+              << (notificationsEnabled ? "enabled." : "disabled.")
+              << '\n';
+}
